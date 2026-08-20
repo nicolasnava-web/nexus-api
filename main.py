@@ -16,7 +16,9 @@ class Servico(BaseModel):
     descricao: str
     cidade: str
     preco: float
-
+    telefone: str
+    avaliacao: float
+    
 
 servicos = []
 
@@ -25,7 +27,9 @@ servicos = []
 def inicio():
 
     return {
-        "mensagem": "NEXUS API funcionando!"
+        "aplicacao": "NEXUS Services",
+        "status": "online",
+        "versao": "1.0"
     }
 @app.post("/servicos")
 def criar_servico(servico: Servico):
